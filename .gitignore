@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# builds
+.next/
+dist/
+build/
+coverage/
+
+# env
+.env
+.env.local
+.env.*
+!.env.example
+
+# misc
+*.log
+tmp/
+out/
+

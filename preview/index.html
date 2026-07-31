@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CompliancePilot AI Preview</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #f6f8fc; font-family: Inter, Arial, sans-serif; }
+    .bar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; background: rgba(255,255,255,.8); backdrop-filter: blur(14px); border-bottom: 1px solid #dbe4f0; }
+    .title { font-weight: 800; color: #0f172a; }
+    .meta { font-size: 13px; color: #64748b; }
+    .wrap { padding: 18px; }
+    iframe { width: 100%; height: calc(100vh - 86px); border: 0; border-radius: 24px; background: white; box-shadow: 0 24px 80px rgba(15,23,42,.10); }
+    a { color: #2563eb; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <div>
+      <div class="title">CompliancePilot AI</div>
+      <div class="meta">Local preview on localhost</div>
+    </div>
+    <div class="meta"><a href="/compliancepilot-preview.svg" target="_blank">Open SVG</a></div>
+  </div>
+  <div class="wrap">
+    <iframe src="/compliancepilot-preview.svg" title="CompliancePilot AI preview"></iframe>
+  </div>
+</body>
+</html>

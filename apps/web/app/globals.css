@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 248 249 252;
+  --foreground: 15 23 42;
+  --muted: 226 232 240;
+  --card: 255 255 255;
+  --border: 226 232 240;
+  --primary: 37 99 235;
+  --accent: 14 165 233;
+}
+
+.dark {
+  --background: 8 12 24;
+  --foreground: 241 245 249;
+  --muted: 30 41 59;
+  --card: 15 23 42;
+  --border: 30 41 59;
+  --primary: 96 165 250;
+  --accent: 45 212 191;
+}
+
+html {
+  background: rgb(var(--background));
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 28%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.12), transparent 22%),
+    rgb(var(--background));
+  color: rgb(var(--foreground));
+}
+
+* {
+  border-color: rgb(var(--border));
+}
+
+.glass {
+  backdrop-filter: blur(18px);
+  background: color-mix(in srgb, rgb(var(--card)) 78%, transparent);
+  border: 1px solid color-mix(in srgb, rgb(var(--border)) 60%, transparent);
+}
